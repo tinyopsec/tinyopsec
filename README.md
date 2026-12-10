@@ -1,141 +1,71 @@
-<div align="center">
+# tinyopsec
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0E2426&height=240&section=header&text=tinyopsec&fontSize=72&fontColor=59C6B5&fontAlignY=42&animation=fadeIn&desc=Systems%20Programming%20%7C%20Machine%20Learning%20Engineering%20%7C%20Security&descSize=18&descColor=A4FBB6&descAlignY=78" alt="tinyopsec" width="100%">
+Freelance software engineer. I write systems code in C and C++, and machine learning tooling in Python and CUDA.
 
-</div>
-
-<br>
-
-<table width="100%">
-  <tr>
-    <td colspan="2" align="center" width="65%">
-      <img src="https://raw.githubusercontent.com/tinyopsec/tinyopsec/main/assets/aboutme.png" alt="About Me" width="100%">
-    </td>
-    <td rowspan="2" align="center" width="35%">
-      <img src="https://raw.githubusercontent.com/tinyopsec/tinyopsec/main/assets/terry.gif" alt="Dancing Terry" width="100%">
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="32.5%">
-      <img src="https://raw.githubusercontent.com/tinyopsec/tinyopsec/main/assets/interests.png" alt="Interests" width="100%">
-    </td>
-    <td align="center" width="32.5%">
-      <img src="https://raw.githubusercontent.com/tinyopsec/tinyopsec/main/assets/logo.gif" alt="logo" width="100%">
-    </td>
-  </tr>
-  <tr>
-    <td colspan="3" align="center">
-      <h3>Projects</h3>
-      <p>Personal projects focused on <strong>simplicity</strong>, <strong>performance</strong> and learning by doing.<br>
-      Tools, scripts and experiments in system optimization and security.</p>
-      <p>
-        <a href="https://github.com/tinyopsec"><img src="https://img.shields.io/static/v1?label=GitHub&message=tinyopsec&color=33ACB4&labelColor=0E2426&logo=github&logoColor=33ACB4" alt="GitHub"></a>&nbsp;
-        <a href="https://huggingface.co/tinyopsec"><img src="https://img.shields.io/static/v1?label=Hugging%20Face&message=40%2B%20repositories&color=FFD21E&labelColor=0E2426&logo=huggingface&logoColor=FFD21E" alt="Hugging Face"></a>&nbsp;
-        <img src="https://img.shields.io/github/followers/tinyopsec?style=flat&label=Followers&color=33ACB4&labelColor=0E2426" alt="Followers">
-      </p>
-    </td>
-  </tr>
-</table>
-
-<br>
+[GitHub](https://github.com/tinyopsec) · [Hugging Face](https://huggingface.co/tinyopsec)
 
 ## About
 
-Freelance software engineer with commercial experience. I write systems code in C and C++ and machine learning tooling in Python and CUDA.
+I build software that is small, readable and easy to audit. Less code means fewer bugs, a smaller attack surface and a faster review.
 
-I build software that is small, readable and easy to audit. Less code means fewer bugs, a smaller attack surface and a faster review. I prefer minimal dependencies, POSIX tooling and designs that one person can fully understand in an afternoon. I also contribute to open source projects.
-
-<br>
+I prefer minimal dependencies and POSIX tooling, and designs that one person can fully understand in an afternoon. I also contribute to open source projects.
 
 ## Focus
 
-* **Systems programming:** C, C++, POSIX, performance work
-* **Machine learning:** quantization, QLoRA fine tuning, inference optimization
-* **GPU computing:** CUDA kernels and GPU pipelines
-* **Security:** minimal, reviewable code with a small trusted base
-* **Platforms:** Darwin, FreeBSD, OpenBSD, NetBSD, Plan 9, illumos
-
-<br>
+| Area | Work |
+| --- | --- |
+| Systems programming | C, C++, POSIX, performance work |
+| Machine learning | Quantization, QLoRA fine tuning, inference optimization |
+| GPU computing | CUDA kernels and GPU pipelines |
+| Security | Minimal, reviewable code with a small trusted base |
+| Platforms | Darwin, FreeBSD, OpenBSD, NetBSD, Plan 9, illumos |
 
 ## Languages
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,py,rust,go,java,js,ts,cs,lua,bash,kotlin,php,ruby,perl,haskell&theme=dark&perline=8" alt="C, C++, Python, Rust, Go, Java, JavaScript, TypeScript, C#, Lua, Bash, Kotlin, PHP, Ruby, Perl, Haskell" width="560">
-</p>
+Primary: C, C++, Python. Professional experience in eight more languages.
 
-<p align="center">Primary: <b>C</b>, <b>C++</b>, <b>Python</b>. Professional experience in eight more languages.</p>
-
-<br>
+Also in use: Rust, Go, Java, JavaScript, TypeScript, C#, Lua, Bash, Kotlin, PHP, Ruby, Perl, Haskell.
 
 ## Platforms
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,arch,debian,ubuntu,nix,windows&theme=dark&perline=6" alt="Linux, Arch, Debian, Ubuntu, Nix, Windows" width="420">
-</p>
+Linux (Arch, Debian, Ubuntu), Nix and Windows, with FreeBSD, OpenBSD, NetBSD and Darwin alongside them.
 
-<p align="center">
-  <img src="https://cdn.simpleicons.org/freebsd/AB2B28" alt="FreeBSD" height="56">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/openbsd/F2CA30" alt="OpenBSD" height="56">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/netbsd/FF6600" alt="NetBSD" height="56">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/apple/A2AAAD" alt="Apple Darwin" height="56">
-</p>
-
-<p align="center">Particular interest in Darwin internals and the BSD family.</p>
-
-<br>
+Particular interest in Darwin internals and the BSD family.
 
 ## Machine learning
 
 Applied ML engineering with an emphasis on efficient training and inference on constrained hardware.
 
-* Quantization of large language models for lower memory use and faster inference
-* QLoRA and other parameter efficient fine tuning methods
-* Custom CUDA development
-* Model publishing and maintenance on Hugging Face
+- Quantization of large language models for lower memory use and faster inference
+- QLoRA and other parameter efficient fine tuning methods
+- Custom CUDA development
+- Model publishing and maintenance on Hugging Face
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,py&theme=dark&perline=3" alt="PyTorch, TensorFlow, Python" width="210">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/nvidia/76B900" alt="NVIDIA CUDA" height="56">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/huggingface/FFD21E" alt="Hugging Face" height="56">
-</p>
-
-<br>
+PyTorch, TensorFlow and Python, with NVIDIA CUDA and Hugging Face.
 
 ## Tooling
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=neovim,vim,bash,git,github,cmake,docker,md&theme=dark&perline=8" alt="Neovim, Vim, Bash, Git, GitHub, CMake, Docker, Markdown" width="560">
-</p>
+Neovim, Vim, Bash, Git, GitHub, CMake, Docker and Markdown.
 
-<p align="center">Terminal centered workflow: tmux, Make, suckless style software.</p>
-
-<br>
+A terminal centered workflow: tmux, Make, suckless style software.
 
 ## Principles
 
-1. **Simplicity.** The simplest design that solves the problem is the right one.
-2. **Auditability.** Code should be short enough to read in full.
-3. **Minimalism.** Every dependency and feature must justify its cost.
-4. **Performance.** Measure first, then optimize what matters.
-
-<br>
+1. Simplicity. The simplest design that solves the problem is the right one.
+2. Auditability. Code should be short enough to read in full.
+3. Minimalism. Every dependency and feature must justify its cost.
+4. Performance. Measure first, then optimize what matters.
 
 ## Services
 
 Available for freelance work:
 
-* Systems and low level development in C and C++
-* Machine learning engineering: quantization, fine tuning, deployment
-* CUDA and performance optimization
-* Code review and security oriented refactoring
-* Tooling and automation
+- Systems and low level development in C and C++
+- Machine learning engineering: quantization, fine tuning, deployment
+- CUDA and performance optimization
+- Code review and security oriented refactoring
+- Tooling and automation
 
-**Contact:** open an issue or discussion on any repository, or use the links on my GitHub profile.
+## Contact
 
-<br>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0E2426&height=100&section=footer" alt="" width="100%">
-
-</div>
+Open an issue or discussion on any repository, or use the links on my GitHub profile: [github.com/tinyopsec](https://github.com/tinyopsec).
