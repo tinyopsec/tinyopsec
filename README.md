@@ -73,6 +73,7 @@ I build software that is small, readable and easy to audit. Less code means fewe
 </p>
 
 <p align="center">
+  <img src="https://cdn.simpleicons.org/linux/FCC624" alt="Linux" height="56">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/freebsd/AB2B28" alt="FreeBSD" height="56">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/openbsd/F2CA30" alt="OpenBSD" height="56">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/netbsd/FF6600" alt="NetBSD" height="56">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
