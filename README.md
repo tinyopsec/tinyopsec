@@ -26,8 +26,7 @@
   <tr>
     <td colspan="3" align="center">
       <h3>Projects</h3>
-      <p>Personal projects focused on <strong>simplicity</strong>, <strong>performance</strong> and learning by doing.<br>
-      Tools, scripts and experiments in system optimization and security.</p>
+      <p>Personal projects in system optimization and security. Tools, scripts and experiments I built to learn by doing.</p>
       <p>
         <a href="https://github.com/tinyopsec"><img src="https://img.shields.io/static/v1?label=GitHub&message=tinyopsec&color=33ACB4&labelColor=0E2426&logo=github&logoColor=33ACB4" alt="GitHub"></a>&nbsp;
         <a href="https://huggingface.co/tinyopsec"><img src="https://img.shields.io/static/v1?label=Hugging%20Face&message=40%2B%20repositories&color=FFD21E&labelColor=0E2426&logo=huggingface&logoColor=FFD21E" alt="Hugging Face"></a>&nbsp;
@@ -63,7 +62,7 @@ I build software that is small, readable and easy to audit. Less code means fewe
   <img src="https://skillicons.dev/icons?i=c,cpp,py,rust,go,java,js,ts,cs,lua,bash,kotlin,php,ruby,perl,haskell&theme=dark&perline=8" alt="C, C++, Python, Rust, Go, Java, JavaScript, TypeScript, C#, Lua, Bash, Kotlin, PHP, Ruby, Perl, Haskell" width="560">
 </p>
 
-<p align="center">Primary: <b>C</b>, <b>C++</b>, <b>Python</b>. Professional experience in eight more languages.</p>
+<p align="center">Primary: C, C++, Python. Professional experience in eight more languages.</p>
 
 <br>
 
@@ -80,18 +79,18 @@ I build software that is small, readable and easy to audit. Less code means fewe
   <img src="https://cdn.simpleicons.org/apple/A2AAAD" alt="Apple Darwin" height="56">
 </p>
 
-<p align="center">Particular interest in Darwin internals and the BSD family.</p>
+<p align="center">Particular interest in Darwin internals and BSD.</p>
 
 <br>
 
 ## Machine learning
 
-Applied ML engineering with an emphasis on efficient training and inference on constrained hardware.
+I train and run models on hardware with limited memory and compute.
 
-* Quantization of large language models for lower memory use and faster inference
-* QLoRA and other parameter efficient fine tuning methods
-* Custom CUDA development
-* Model publishing and maintenance on Hugging Face
+* Quantizing large language models to use less memory and run faster
+* Fine-tuning with QLoRA and other parameter-efficient methods
+* Writing custom CUDA kernels
+* Publishing and maintaining models on Hugging Face
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,py&theme=dark&perline=3" alt="PyTorch, TensorFlow, Python" width="210">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -107,16 +106,16 @@ Applied ML engineering with an emphasis on efficient training and inference on c
   <img src="https://skillicons.dev/icons?i=neovim,vim,bash,git,github,cmake,docker,md&theme=dark&perline=8" alt="Neovim, Vim, Bash, Git, GitHub, CMake, Docker, Markdown" width="560">
 </p>
 
-<p align="center">Terminal centered workflow: tmux, Make, suckless style software.</p>
+<p align="center">Terminal-centered workflow: tmux, Make, and suckless-style software.</p>
 
 <br>
 
 ## Principles
 
-1. **Simplicity.** The simplest design that solves the problem is the right one.
-2. **Auditability.** Code should be short enough to read in full.
-3. **Minimalism.** Every dependency and feature must justify its cost.
-4. **Performance.** Measure first, then optimize what matters.
+1. The simplest design that solves the problem.
+2. Code short enough to read in full.
+3. Every dependency and feature has to justify its cost.
+4. Measure first, then optimize what matters.
 
 <br>
 
@@ -124,10 +123,10 @@ Applied ML engineering with an emphasis on efficient training and inference on c
 
 Available for freelance work:
 
-* Systems and low level development in C and C++
-* Machine learning engineering: quantization, fine tuning, deployment
+* Systems and low-level development in C and C++
+* Machine learning engineering: quantization, fine-tuning, deployment
 * CUDA and performance optimization
-* Code review and security oriented refactoring
+* Code review and security-oriented refactoring
 * Tooling and automation
 
 **Contact:** open an issue or discussion on any repository, or use the links on my GitHub profile.
