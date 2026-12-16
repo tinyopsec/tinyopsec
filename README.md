@@ -6,19 +6,15 @@
 
 <br>
 
-<table width="100%">
-  <tr>
-    <td colspan="3" align="center">
-      <h3>Projects</h3>
-      <p>Personal projects in system optimization and security. Tools, scripts and experiments I built to learn by doing.</p>
-      <p>
-        <a href="https://github.com/tinyopsec"><img src="https://img.shields.io/static/v1?label=GitHub&message=tinyopsec&color=33ACB4&labelColor=0E2426&logo=github&logoColor=33ACB4" alt="GitHub"></a>&nbsp;
-        <a href="https://huggingface.co/tinyopsec"><img src="https://img.shields.io/static/v1?label=Hugging%20Face&message=120%2B%20repositories&color=FFD21E&labelColor=0E2426&logo=huggingface&logoColor=FFD21E" alt="Hugging Face"></a>&nbsp;
-        <img src="https://img.shields.io/github/followers/tinyopsec?style=flat&label=Followers&color=33ACB4&labelColor=0E2426" alt="Followers">
-      </p>
-    </td>
-  </tr>
-</table>
+## ```Projects```
+
+Personal projects in system optimization and security. Tools, scripts and experiments I built to learn by doing.
+
+<p align="center">
+  <a href="https://github.com/tinyopsec"><img src="https://img.shields.io/static/v1?label=GitHub&message=tinyopsec&color=33ACB4&labelColor=0E2426&logo=github&logoColor=33ACB4" alt="GitHub"></a>&nbsp;
+  <a href="https://huggingface.co/tinyopsec"><img src="https://img.shields.io/static/v1?label=Hugging%20Face&message=120%2B%20repositories&color=FFD21E&labelColor=0E2426&logo=huggingface&logoColor=FFD21E" alt="Hugging Face"></a>&nbsp;
+  <img src="https://img.shields.io/github/followers/tinyopsec?style=flat&label=Followers&color=33ACB4&labelColor=0E2426" alt="Followers">
+</p>
 
 <br>
 
