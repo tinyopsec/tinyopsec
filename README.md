@@ -38,7 +38,7 @@
 
 <br>
 
-## About
+## ```About```
 
 Freelance software engineer with commercial experience. I write systems code in C and C++ and machine learning tooling in Python and CUDA.
 
@@ -46,7 +46,7 @@ I build software that is small, readable and easy to audit. Less code means fewe
 
 <br>
 
-## Focus
+## ```Focus```
 
 * **Systems programming:** C, C++, POSIX, performance work
 * **Machine learning:** quantization, QLoRA fine tuning, inference optimization
@@ -56,7 +56,7 @@ I build software that is small, readable and easy to audit. Less code means fewe
 
 <br>
 
-## Languages
+## ```Languages```
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,py,rust,go,java,js,ts,cs,lua,bash,kotlin,php,ruby,perl,haskell&theme=dark&perline=8" alt="C, C++, Python, Rust, Go, Java, JavaScript, TypeScript, C#, Lua, Bash, Kotlin, PHP, Ruby, Perl, Haskell" width="560">
@@ -66,7 +66,7 @@ I build software that is small, readable and easy to audit. Less code means fewe
 
 <br>
 
-## Platforms
+## ```Platforms```
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=linux,arch,debian,ubuntu,nix,windows&theme=dark&perline=6" alt="Linux, Arch, Debian, Ubuntu, Nix, Windows" width="420">
@@ -84,7 +84,7 @@ I build software that is small, readable and easy to audit. Less code means fewe
 
 <br>
 
-## Machine learning
+## ```Machine learning```
 
 I train and run models on hardware with limited memory and compute.
 
@@ -101,7 +101,7 @@ I train and run models on hardware with limited memory and compute.
 
 <br>
 
-## Tooling
+## ```Tooling```
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=neovim,vim,bash,git,github,cmake,docker,md&theme=dark&perline=8" alt="Neovim, Vim, Bash, Git, GitHub, CMake, Docker, Markdown" width="560">
@@ -111,7 +111,7 @@ I train and run models on hardware with limited memory and compute.
 
 <br>
 
-## Principles
+## ```Principles```
 
 1. The simplest design that solves the problem.
 2. Code short enough to read in full.
@@ -120,7 +120,7 @@ I train and run models on hardware with limited memory and compute.
 
 <br>
 
-## Services
+## ```Services```
 
 Available for freelance work:
 
