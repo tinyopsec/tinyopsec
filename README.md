@@ -8,22 +8,6 @@
 
 <table width="100%">
   <tr>
-    <td colspan="2" align="center" width="65%">
-      <img src="https://raw.githubusercontent.com/tinyopsec/tinyopsec/main/assets/aboutme.svg" alt="About Me" width="100%">
-    </td>
-    <td rowspan="2" align="center" width="35%">
-      <img src="https://raw.githubusercontent.com/tinyopsec/tinyopsec/main/assets/terry.gif" alt="Dancing Terry" width="100%">
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="32.5%">
-      <img src="https://raw.githubusercontent.com/tinyopsec/tinyopsec/main/assets/interests.svg" alt="Interests" width="100%">
-    </td>
-    <td align="center" width="32.5%">
-      <img src="https://raw.githubusercontent.com/tinyopsec/tinyopsec/main/assets/logo.gif" alt="logo" width="100%">
-    </td>
-  </tr>
-  <tr>
     <td colspan="3" align="center">
       <h3>Projects</h3>
       <p>Personal projects in system optimization and security. Tools, scripts and experiments I built to learn by doing.</p>
