@@ -7,7 +7,7 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tinyopsec/tinyopsec/main/assets/quote.png" alt="Terry Davis quote" width="100%">
+  <img src="https://raw.githubusercontent.com/tinyopsec/tinyopsec/main/assets/quote.webp" alt="Terry Davis quote" width="100%">
 </p>
 
 <br>
