@@ -6,9 +6,9 @@
 
 <br>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/tinyopsec/tinyopsec/main/assets/quote.webp" alt="Terry Davis quote" width="100%">
-</p>
+<div align="center"> 
+ <img width="500" alt="Terry Davis quote" src="https://raw.githubusercontent.com/tinyopsec/tinyopsec/main/assets/quote.webp" />
+</div>
 
 <br>
 
