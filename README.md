@@ -9,7 +9,7 @@
 <table width="100%">
   <tr>
     <td colspan="2" align="center" width="65%">
-      <img src="https://raw.githubusercontent.com/tinyopsec/tinyopsec/main/assets/aboutme.png" alt="About Me" width="100%">
+      <img src="https://raw.githubusercontent.com/tinyopsec/tinyopsec/main/assets/aboutme.svg" alt="About Me" width="100%">
     </td>
     <td rowspan="2" align="center" width="35%">
       <img src="https://raw.githubusercontent.com/tinyopsec/tinyopsec/main/assets/terry.gif" alt="Dancing Terry" width="100%">
@@ -17,7 +17,7 @@
   </tr>
   <tr>
     <td align="center" width="32.5%">
-      <img src="https://raw.githubusercontent.com/tinyopsec/tinyopsec/main/assets/interests.png" alt="Interests" width="100%">
+      <img src="https://raw.githubusercontent.com/tinyopsec/tinyopsec/main/assets/interests.svg" alt="Interests" width="100%">
     </td>
     <td align="center" width="32.5%">
       <img src="https://raw.githubusercontent.com/tinyopsec/tinyopsec/main/assets/logo.gif" alt="logo" width="100%">
