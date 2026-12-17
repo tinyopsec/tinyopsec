@@ -6,12 +6,6 @@
 
 <br>
 
-<div align="center"> 
- <img width="500" height="200" alt="Terry Davis quote" src="https://raw.githubusercontent.com/tinyopsec/tinyopsec/main/assets/quote.webp" />
-</div>
-
-<br>
-
 ## ```Projects```
 
 Personal projects in system optimization and security. Tools, scripts and experiments I built to learn by doing.
