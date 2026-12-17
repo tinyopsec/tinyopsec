@@ -4,17 +4,17 @@
 
 </div>
 
+<p align="center">
+  <a href="https://github.com/tinyopsec"><img src="https://img.shields.io/static/v1?label=GitHub&message=tinyopsec&color=33ACB4&labelColor=0E2426&logo=github&logoColor=59C6B5" alt="GitHub" height="24"></a>&nbsp;
+  <a href="https://huggingface.co/tinyopsec"><img src="https://img.shields.io/static/v1?label=Hugging%20Face&message=120%2B%20repositories&color=33ACB4&labelColor=0E2426&logo=huggingface&logoColor=59C6B5" alt="Hugging Face" height="24"></a>&nbsp;
+  <img src="https://img.shields.io/github/followers/tinyopsec?style=flat&label=Followers&color=33ACB4&labelColor=0E2426" alt="Followers" height="24">
+</p>
+
 <br>
 
 ## ```Projects```
 
 Personal projects in system optimization and security. Tools, scripts and experiments I built to learn by doing.
-
-<p align="center">
-  <a href="https://github.com/tinyopsec"><img src="https://img.shields.io/static/v1?label=GitHub&message=tinyopsec&color=33ACB4&labelColor=0E2426&logo=github&logoColor=33ACB4" alt="GitHub"></a>&nbsp;
-  <a href="https://huggingface.co/tinyopsec"><img src="https://img.shields.io/static/v1?label=Hugging%20Face&message=120%2B%20repositories&color=FFD21E&labelColor=0E2426&logo=huggingface&logoColor=FFD21E" alt="Hugging Face"></a>&nbsp;
-  <img src="https://img.shields.io/github/followers/tinyopsec?style=flat&label=Followers&color=33ACB4&labelColor=0E2426" alt="Followers">
-</p>
 
 <br>
 
@@ -49,15 +49,7 @@ I build software that is small, readable and easy to audit. Less code means fewe
 ## ```Platforms```
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,arch,debian,ubuntu,nix,windows&theme=dark&perline=6" alt="Linux, Arch, Debian, Ubuntu, Nix, Windows" width="420">
-</p>
-
-<p align="center">
-  <img src="https://cdn.simpleicons.org/linux/FCC624" alt="Linux" height="56">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/freebsd/AB2B28" alt="FreeBSD" height="56">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/openbsd/F2CA30" alt="OpenBSD" height="56">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/netbsd/FF6600" alt="NetBSD" height="56">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/apple/A2AAAD" alt="Apple Darwin" height="56">
+  <img src="assets/platforms.svg" alt="Linux, Arch, Debian, Ubuntu, Nix, Windows, FreeBSD, OpenBSD, NetBSD, Darwin" width="346">
 </p>
 
 <p align="center">Particular interest in Darwin internals and BSD.</p>
@@ -74,9 +66,7 @@ I train and run models on hardware with limited memory and compute.
 * Publishing and maintaining models on Hugging Face
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,py&theme=dark&perline=3" alt="PyTorch, TensorFlow, Python" width="210">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/nvidia/76B900" alt="NVIDIA CUDA" height="56">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/huggingface/FFD21E" alt="Hugging Face" height="56">
+  <img src="assets/ml.svg" alt="PyTorch, TensorFlow, NVIDIA CUDA, Hugging Face" width="275">
 </p>
 
 <br>
@@ -84,7 +74,7 @@ I train and run models on hardware with limited memory and compute.
 ## ```Tooling```
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=neovim,vim,bash,git,github,cmake,docker,md&theme=dark&perline=8" alt="Neovim, Vim, Bash, Git, GitHub, CMake, Docker, Markdown" width="560">
+  <img src="https://skillicons.dev/icons?i=neovim,vim,git,github,cmake,docker,md&theme=dark&perline=7" alt="Neovim, Vim, Git, GitHub, CMake, Docker, Markdown" width="489">
 </p>
 
 <p align="center">Terminal-centered workflow: tmux, Make, and suckless-style software.</p>
